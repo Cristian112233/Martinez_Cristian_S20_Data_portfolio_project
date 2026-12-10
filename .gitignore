@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# Archivos temporales de Excel
+~$*.xlsx
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
